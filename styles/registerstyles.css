@@ -1,0 +1,105 @@
+
+/*Dinuri*/
+/*Register styles*/
+
+body {
+    color: black;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+* {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-image: url("../images/registerbg.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+
+
+.box {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 90vh;
+}
+
+.container {
+    background-color: rgba(74, 84, 86, 0.6);
+    border-radius: 30px;
+    width: 800px;
+    display: flex;
+    flex-direction: column;
+    padding: 10px 15px;
+}
+
+header {
+    padding: auto;
+    color: white;
+    font-size: 30px;
+    display: flex;
+    justify-content: center;
+    padding: 10px 0;
+
+}
+
+.field-name {
+    color: white;
+    padding-left: 20px;
+
+}
+
+
+.input-field {
+    display: flex;
+    flex-direction: column;
+}
+
+input {
+    margin-bottom: 10px;
+}
+
+.input {
+    height: 45px;
+    width: 87%;
+    border: none;
+    outline: none;
+    border-radius: 30px;
+    color: white;
+    padding: 0 0 0 45px;
+    background: rgba(255, 255, 255, 0.05);
+}
+
+::-webkit-input-placeholder {
+    color: white;
+}
+
+.submit {
+    margin-top: 10px;
+    border: none;
+    border-radius: 30px;
+    font-size: 15px;
+    height: 45px;
+    outline: none;
+    width: 100%;
+    background-color: rgba(255, 255, 255, 0.7);
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.submit:hover,
+input:hover {
+    box-shadow: 1px 4px 4px 1px rgba(0, 0, 0, 0.2);
+}
+
+.goback {
+    padding-bottom: 30px;
+    margin-top: 15px;
+    color: white;
+}

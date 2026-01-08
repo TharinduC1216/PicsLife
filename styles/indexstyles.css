@@ -1,0 +1,149 @@
+/*Dinuri*/
+
+
+/*Image slider - home*/
+
+.slider-container {
+    margin: auto;
+    text-align: center;
+    display: flexbox;
+    max-width: 1200px;
+    width: 95%;
+}
+
+.slider-wrapper {
+    position: relative;
+}
+
+.slider-wrapper .material-symbols-rounded {
+    position: absolute;
+    top: 50%;
+    height: 50px;
+    width: 50px;
+    color: #fff;
+    border: none;
+    outline: none;
+    background: #000;
+    font-size: 2.2rem;
+    cursor: pointer;
+    border-radius: 50%;
+    transform: translateY(-50%);
+}
+
+.slider-wrapper .material-symbols-rounded:hover {
+    background: #444;
+}
+
+.slider-wrapper .material-symbols-rounded#prev-slide {
+    left: -20px;
+    display: none;
+}
+
+.slider-wrapper .material-symbols-rounded#next-slide {
+    right: -20px;
+}
+
+.slider-wrapper .image-list {
+    display: grid;
+    gap: 18px;
+    font-size: 0;
+    margin-bottom: 30px;
+    overflow-x: auto;
+    scrollbar-width: none;
+    grid-template-columns: repeat(10, 1fr);
+}
+
+.slider-wrapper .image-list::-webkit-scrollbar {
+    display: none;
+}
+
+.slider-wrapper .image-list .image-item {
+    width: 325px;
+    height: 400px;
+    object-fit: cover;
+}
+
+.slider-scrollbar {
+    display: none;
+}
+
+
+/*Quote*/
+.quote,
+.quote-n {
+    margin-top: 50px;
+    text-align: center;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-style: italic;
+    font-size: 20px;
+    font-weight: bold;
+    color: #242f5c;
+}
+
+.quote-n {
+    text-align: center;
+    padding-left: 420px;
+    font-size: 17px;
+}
+
+/*Recent Albums*/
+.home-section3-header {
+    padding-left: 40px;
+}
+
+.section3-col {
+    width: 33.29%;
+    text-align: center;
+}
+
+.recentalbum-row {
+    display: flex;
+    margin: 30px;
+}
+
+.img-container {
+    size: 100%;
+    margin: 10px, 30px;
+}
+
+.home-albumcover {
+    margin: 10px 30px;
+    padding: 10px 30px;
+    width: 70%;
+    height: auto;
+}
+
+.cover-title a {
+    text-decoration: none;
+    font-size: 22px;
+    color: black;
+    font-weight: bold;
+}
+
+
+.cover-title a:hover {
+    text-decoration: underline;
+    font-size: 23px;
+    transition-duration: 0.2s;
+}
+
+
+/*See more in Gallery*/
+.link {
+    background-color: rgb(190, 193, 191);
+    padding: 10px;
+    text-align: center;
+    font-size: 23px;
+    font-weight: bold;
+}
+
+.link a {
+    color: #0b2527;
+    text-decoration: none;
+}
+
+.link:hover {
+    background-color: rgb(126, 136, 149);
+    transition: 0.2s;
+}
+

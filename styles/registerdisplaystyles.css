@@ -1,0 +1,28 @@
+/*Dinuri*/
+
+a.crud-btn-dn, button.crud-btn-dn {
+    display: inline-block;
+    padding: 8px 15px;
+    margin: 20px 20px;
+    background-color: #d1cfcf;
+    color: rgb(0, 0, 0);
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 5px;
+    border: none;
+}
+
+.crud-btn-dn:hover {
+    background-color: #535456;
+    color: #ffffff;
+}
+
+.tr{
+    margin: 20px;
+}
+
+.td {
+    text-align: center;
+    margin: auto;
+    padding: 15px 0;
+}    

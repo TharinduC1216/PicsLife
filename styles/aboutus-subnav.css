@@ -1,0 +1,22 @@
+/*Dinuri*/
+/*Abous Us*/
+/*sub navigation*/
+
+.aboutus-nav {
+    justify-content: center;
+    list-style-type: none;
+    display: flex;
+    padding-top: auto;
+}
+
+
+.aboutus-nav li a {
+    text-decoration: none;
+    color: black;
+    font-size: 17px;
+    margin: 50px;
+}
+
+.aboutus-nav li a:hover {
+    color: #5f5f60;
+}

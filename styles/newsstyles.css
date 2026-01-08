@@ -1,0 +1,57 @@
+/*Tharushi*/
+
+.slider-wrapper {
+  width: 600px; 
+  overflow: hidden;
+  position: relative;
+  margin-bottom: 20px;
+  margin-left: 500px;
+}
+.para1 {
+  font-size: 30px;
+  font-weight: 30;
+  font-style: italic;
+  margin-top: 60px;
+  margin-left: 140px;
+  margin-bottom: 40px; 
+}
+
+.image-list {
+  display: flex;
+  transition: transform 0.5s ease-in-out;
+}
+
+.image-list2 {
+  display: flex;
+  transition: transform 0.5s ease-in-out;
+}
+
+.image-item {
+  flex: 100%;
+  width: 600px;
+  height: 450px;
+}
+
+.slider-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  background: rgba(0, 0, 0, 0.5);
+  color: white;
+  padding: 10px;
+  border: none;
+  z-index: 1;
+}
+
+#prev-slide1, #prev-slide2 {
+  left: 0;
+}
+
+#next-slide1, #next-slide2 {
+  right: 0;
+}
+
+
+
+

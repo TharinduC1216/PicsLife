@@ -1,0 +1,68 @@
+/*Tharushi*/
+/*Styles for about us main page*/
+
+/*Home Page*/
+body{
+    background-color: #d4d4dd;
+    color: black;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.container .row-1 {
+    display: flex;
+    flex-wrap: wrap;
+}
+/*body-col-1*/
+.container .row-1 .img-col .body-col-1 .body-image_1{
+    size: 300px;
+    height: 330px;
+    margin-left: 100px;
+    margin-right: 70%;
+    padding-top: 60px;
+    padding-bottom: 40px;
+    width: 500px;
+}
+.container .row-1 .img-col .body-col-1 .body-image_2{  
+    size: 300px;
+    height: 330px;
+    margin-left: 100px;
+    margin-right: 70%;
+    padding-top: 60px;
+    padding-bottom: 40px;
+    width: 500px;
+}
+.container .row-1 .img-col .body-col-1 .body-image_3{  
+    size: 300px;
+    height: 330px;
+    margin-left: 100px;
+    margin-right: 70%;
+    padding-top: 60px;
+    padding-bottom: 40px;
+    width: 500px;
+}
+
+/*body column 2*/
+.container .row-1 .body-col-2{
+    margin: -1250px 150px 40px 700px;
+    display:inline-flex;
+    flex-wrap: wrap;
+    font-size: 18px;
+    color: #091829;
+    text-transform: capitalize;
+    font-weight: 500;
+    text-align: left;
+}
+.container .row-1 .body-col-2 .title{
+    margin: -1350px 0 40px 50px;
+    display:inline-flex;
+    flex-wrap: wrap;
+    font-size: 18px;
+    color: #091829;
+    text-transform: capitalize;
+    font-weight: 500;
+    text-align: left;
+}
+
+

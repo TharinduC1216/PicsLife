@@ -1,0 +1,86 @@
+/*Tharindu*/
+.container2 {
+    position: relative;
+    width: 800px;
+    width: 100%;
+    background: rgba(255, 255, 255, 0.3); /* Transparent background */
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+}
+
+.container header {
+    font-size: 24px;
+    color: #333;
+    font-weight: 500;
+    text-align: center;
+}
+
+.container .form {
+    margin-top: 30px;
+}
+
+.input-box {
+    width: 100%;
+    margin-top: 20px;
+}
+
+.input-box label {
+    color: #333;
+}
+
+.input-box input,
+.input-box select {
+    height: 50px;
+    width: 100%;
+    outline: none;
+    font-size: 1rem;
+    color: #333; /* Change text color to contrast with background */
+    margin-top: 8px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    padding: 0 15px;
+}
+
+.input-box input::placeholder,
+.input-box select::placeholder {
+    color: #999; /* Placeholder text color */
+}
+
+.event-box {
+    margin-top: 20px;
+}
+
+.type-option {
+    display: flex;
+    align-items: center;
+    column-gap: 50px;
+}
+
+.event-type {
+    column-gap: 5px;
+    cursor: pointer;
+}
+
+.submit-btn {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    background-color:#4CAF50 ;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 1rem;
+    margin-top: 20px;
+}
+
+.submit-btn:hover {
+    background-color: #4CAF50;
+}
+
+.error-message {
+    color: red;
+    font-size: 0.8rem;
+    margin-top: 5px;
+}

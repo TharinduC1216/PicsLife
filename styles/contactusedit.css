@@ -1,0 +1,74 @@
+/*Kojee*/
+
+.container {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+h1 {
+    font-size: 32px;
+    color: #4CAF50; /* Green color */
+    margin-bottom: 20px;
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%; /* Expand table to fill the entire width */
+    max-width: 800px; /* Limit maximum width */
+    margin: auto; /* Center the table */
+    background-color:#d4d4dd;
+    margin-bottom: 20px;
+}
+
+th, td {
+    border: 1px solid#9c9999;
+    text-align: left;
+    padding: 8px;
+}
+
+th {
+    background-color: #f2f2f2;
+}
+
+tr:nth-child(even) {
+    background-color:#d4d4dd;
+}
+
+form {
+    margin-top: 20px;
+}
+
+input[type="text"] {
+    width: 100%;
+    padding: 8px;
+    box-sizing: border-box;
+}
+
+.update-button:hover{
+
+    background-color:blue;
+}
+
+input[type="submit"] {
+    background-color: #4CAF50;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    display: block; /* To make the button appear below the table */
+    margin-top: 20px; /* Space between the table and button */
+    margin-left: auto; /* Align button to the right */
+    margin-right: auto; /* Align button to the right */
+}
+
+
+.success-message {
+    background-color: #d4edda;
+    border-color: #c3e6cb;
+    color: #155724;
+    padding: 10px;
+    margin-top: 20px;
+    border: 1px solid transparent;
+    border-radius: .25rem;
+}

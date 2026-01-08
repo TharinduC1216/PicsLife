@@ -1,0 +1,140 @@
+/*Dinuri*/
+/*login*/
+
+* {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-image: url("../images/loginbg.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+.box {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 90vh;
+}
+
+.container {
+    background-color: rgba(32, 10, 44, 0.4);
+    border-radius: 30px;
+    width: 350px;
+    display: flex;
+    flex-direction: column;
+    padding: 40px 15px 20px 15px;
+}
+
+span {
+    color: white;
+    font-size: small;
+    display: flex;
+    justify-content: center;
+    padding: 0 10px;
+}
+
+header {
+    color: white;
+    font-size: 30px;
+    display: flex;
+    justify-content: center;
+    padding: 10px 0;
+
+}
+
+.input-field {
+    display: flex;
+    flex-direction: column;
+}
+
+.input {
+    height: 50px;
+    width: 87%;
+    border: none;
+    outline: none;
+    border-radius: 30px;
+    color: white;
+    padding: 0 0 0 45px;
+    background: rgba(255, 255, 255, 0.1);
+}
+
+i {
+    position: relative;
+    top: -33px;
+    left: 17px;
+    color: white;
+}
+
+/*placeholder color*/
+::-webkit-input-placeholder {
+    color: white;
+}
+
+.submit {
+    border: none;
+    border-radius: 30px;
+    font-size: 15px;
+    height: 45px;
+    outline: none;
+    width: 100%;
+    background-color: rgba(255, 255, 255, 0.7);
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.submit:hover,
+input:hover {
+    box-shadow: 1px 4px 4px 1px rgba(0, 0, 0, 0.2);
+}
+
+.bottom {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    font-size: small;
+    color: white;
+    margin-top: 10px;
+}
+
+.left {
+    display: flex;
+}
+
+label a {
+    color: white;
+    text-decoration: underline;
+}
+
+.registerlink {
+    margin-top: 15px;
+    margin-left: 55%;
+}
+
+.registerlink a {
+    font-size: 15px;
+    color: white;
+    text-decoration: underline;
+}
+
+.goback {
+    margin-top: 15px;
+}
+
+.goback a {
+    font-size: 15px;
+    color: white;
+    text-decoration: underline;
+}
+
+.user-employee {
+    position: absolute;
+    left: 10px;
+    bottom: 10px;
+    width: 20px;
+    height: auto;
+    opacity: 0.4;
+}
